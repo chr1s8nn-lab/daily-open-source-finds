@@ -2,6 +2,16 @@
 
 Good open source apps for accounting, work and day to day life. New finds get added here each day.
 
+## 20 December 2026
+
+Five good ones today, accounting, signing, spreadsheets and food.
+
+- [Dolibarr](https://github.com/Dolibarr/dolibarr). ERP and CRM with accounting, invoicing, orders and stock for a small business.
+- [GnuCash](https://github.com/Gnucash/gnucash). Double entry accounting for personal and small business books.
+- [Documenso](https://github.com/documenso/documenso). Document signing you can run yourself, handy for office paperwork.
+- [NocoDB](https://github.com/nocodb/nocodb). Turns a database into a friendly spreadsheet, useful for lists and trackers.
+- [Mealie](https://github.com/mealie-recipes/mealie). Recipe manager and meal planner for day to day cooking.
+
 ## 19 December 2026
 
 Five good ones today, a mix of accounting, money, notes and passwords.
