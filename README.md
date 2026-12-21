@@ -2,6 +2,14 @@
 
 Good open source apps for accounting, work and day to day life. New finds get added here each day.
 
+## 21 December 2026
+
+- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane). Invoices, clients and payments in one place for small business.
+- [Ledger](https://github.com/ledger/ledger). Double entry accounting with simple text files and clear reports.
+- [Grocy](https://github.com/grocy/grocy). Groceries, stock and household tasks organised at home.
+- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy). Notes, projects and wikis together while keeping control of your data.
+- [Excalidraw](https://github.com/excalidraw/excalidraw). A simple whiteboard for sketches, plans and diagrams.
+
 ## 20 December 2026
 
 Five good ones today, accounting, signing, spreadsheets and food.
@@ -50,8 +58,3 @@ These were starred first, on 18 and 19 December 2026.
 - [Jellyfin](https://github.com/jellyfin/jellyfin). Your own movies, shows and music server.
 - [Home Assistant](https://github.com/home-assistant/core). Smart home control in one place.
 - [Anki](https://github.com/ankitects/anki). Flashcards for learning, great for German words.
-- [LanguageTool](https://github.com/languagetool-org/languagetool). Grammar and spelling checker for writing.
-- [KeePassXC](https://github.com/keepassxreboot/keepassxc). Offline password manager.
-- [Syncthing](https://github.com/syncthing/syncthing). Sync files between your devices directly.
-- [Signal](https://github.com/signalapp/Signal-Android). Private messaging and calls.
-- [Element](https://github.com/element-hq/element-web). Messaging app for Matrix rooms and chats.
