@@ -1,14 +1,24 @@
 # Daily open source finds
 
-Good open source apps for accounting, work and day to day life. New finds get added here each day.
+Good open source apps for accounting, work and day to day life. New finds added most days.
+
+## 22 December 2026
+
+A good mix today, reporting, tasks, subscriptions, home stock and notes.
+
+- [Metabase](https://github.com/metabase/metabase). Dashboards and reports that make numbers easier to share.
+- [Plane](https://github.com/makeplane/plane). Projects, tasks and docs kept together in one tidy place.
+- [Wallos](https://github.com/ellite/Wallos). Tracks subscriptions and recurring costs so renewals do not sneak up.
+- [HomeBox](https://github.com/sysadminsmedia/homebox). Home inventory for items, locations and warranties.
+- [AFFiNE](https://github.com/toeverything/AFFiNE). Notes and docs with planning built in.
 
 ## 21 December 2026
 
-- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane). Invoices, clients and payments in one place for small business.
+- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane). Simple invoicing for freelancers and small businesses, quotes, invoices and payments in one place.
 - [Ledger](https://github.com/ledger/ledger). Double entry accounting with simple text files and clear reports.
 - [Grocy](https://github.com/grocy/grocy). Groceries, stock and household tasks organised at home.
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy). Notes, projects and wikis together while keeping control of your data.
-- [Excalidraw](https://github.com/excalidraw/excalidraw). A simple whiteboard for sketches, plans and diagrams.
+- [Excalidraw](https://github.com/excalidraw/excalidraw). A simple whiteboard for sketches, plans and quick diagrams.
 
 ## 20 December 2026
 
@@ -24,7 +34,7 @@ Five good ones today, accounting, signing, spreadsheets and food.
 
 Five good ones today, a mix of accounting, money, notes and passwords.
 
-- [Bigcapital](https://github.com/bigcapitalhq/bigcapital). Accounting software with invoicing, expenses, inventory and financial reports for a small business.
+- [Bigcapital](https://github.com/bigcapitalhq/bigcapital). Accounting software with invoicing, expenses, inventory and financial reports for a small business..
 - [Sure](https://github.com/we-promise/sure). Personal finance app for tracking money, budgets and investments.
 - [Anarlog](https://github.com/fastrepl/anarlog). Private meeting notepad that keeps notes and transcripts on your own device.
 - [Trilium Notes](https://github.com/TriliumNext/Trilium). Personal knowledge base for organising notes in a tree structure.
