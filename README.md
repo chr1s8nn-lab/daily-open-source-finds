@@ -1,32 +1,44 @@
 # Daily open source finds
 
-Good open source apps for accounting, work and day to day life. New finds added most days.
+A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
+
+## 23 December 2026
+
+A handy mix today, time, money, files, notes and backups.
+
+- [Kimai](https://github.com/kimai/kimai). Time tracking with timesheets, reports and invoices.
+- [Ghostfolio](https://github.com/ghostfolio/ghostfolio). Personal wealth and investment tracking in one place.
+- [LocalSend](https://github.com/localsend/localsend). Sends files between nearby devices without much fuss.
+- [Logseq](https://github.com/logseq/logseq). Notes and knowledge management that stays organised.
+- [Duplicati](https://github.com/duplicati/duplicati). Encrypted backups for keeping important files safe.
 
 ## 22 December 2026
 
-A good mix today, reporting, tasks, subscriptions, home stock and notes.
+Five good ones today, PDFs, forms, backups, photos and music.
 
-- [Metabase](https://github.com/metabase/metabase). Dashboards and reports that make numbers easier to share.
-- [Plane](https://github.com/makeplane/plane). Projects, tasks and docs kept together in one tidy place.
-- [Wallos](https://github.com/ellite/Wallos). Tracks subscriptions and recurring costs so renewals do not sneak up.
-- [HomeBox](https://github.com/sysadminsmedia/homebox). Home inventory for items, locations and warranties.
-- [AFFiNE](https://github.com/toeverything/AFFiNE). Notes and docs with planning built in.
+- [Stirling Tools](https://github.com/Stirling-Tools/Stirling-PDF). PDF tools you can run yourself, handy for office paperwork.
+- [Formbricks](https://github.com/formbricks/formbricks). Surveys and forms for gathering feedback.
+- [restic](https://github.com/restic/restic). Fast, encrypted backups for keeping files safe.
+- [PhotoPrism](https://github.com/photoprism/photoprism). Private photo library that organises pictures for you.
+- [Navidrome](https://github.com/navidrome/navidrome). Your own music streaming server for your collection.
 
 ## 21 December 2026
 
-- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane). Simple invoicing for freelancers and small businesses, quotes, invoices and payments in one place.
-- [Ledger](https://github.com/ledger/ledger). Double entry accounting with simple text files and clear reports.
-- [Grocy](https://github.com/grocy/grocy). Groceries, stock and household tasks organised at home.
-- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy). Notes, projects and wikis together while keeping control of your data.
-- [Excalidraw](https://github.com/excalidraw/excalidraw). A simple whiteboard for sketches, plans and quick diagrams.
+Five good ones today, accounting, dashboards, notes, files and passwords.
+
+- [Akaunting](https://github.com/akaunting/akaunting). Online accounting for small business and freelancers.
+- [Metabase](https://github.com/metabase/metabase). Dashboards and questions for business data, no SQL needed for the basics.
+- [Joplin](https://github.com/laurent22/joplin). Notes and to do lists with sync.
+- [Nextcloud](https://github.com/nextcloud/server). Your own files, calendar and contacts in one place.
+- [Bitwarden](https://github.com/bitwarden/server). Password manager for all your logins.
 
 ## 20 December 2026
 
 Five good ones today, accounting, signing, spreadsheets and food.
 
-- [Dolibarr](https://github.com/Dolibarr/dolibarr). ERP and CRM with accounting, invoicing, orders and stock for a small business.
-- [GnuCash](https://github.com/Gnucash/gnucash). Double entry accounting for personal and small business books.
-- [Documenso](https://github.com/documenso/documenso). Document signing you can run yourself, handy for office paperwork.
+- [Dolibarr](https://github.com/Dolibarr/dolibarr). ERP and CRM with accounting, invoicing, orders and stock.
+- [GnuCash](https://github.com/Gnucash/gnucash). Double entry accounting for personal and small business use.
+- [Documenso](https://github.com/documenso/documenso). Document signing you can run yourself, handy for agreements.
 - [NocoDB](https://github.com/nocodb/nocodb). Turns a database into a friendly spreadsheet, useful for lists and trackers.
 - [Mealie](https://github.com/mealie-recipes/mealie). Recipe manager and meal planner for day to day cooking.
 
@@ -34,11 +46,11 @@ Five good ones today, accounting, signing, spreadsheets and food.
 
 Five good ones today, a mix of accounting, money, notes and passwords.
 
-- [Bigcapital](https://github.com/bigcapitalhq/bigcapital). Accounting software with invoicing, expenses, inventory and financial reports for a small business..
+- [Bigcapital](https://github.com/bigcapitalhq/bigcapital). Accounting software with invoicing, expenses and reports.
 - [Sure](https://github.com/we-promise/sure). Personal finance app for tracking money, budgets and investments.
-- [Anarlog](https://github.com/fastrepl/anarlog). Private meeting notepad that keeps notes and transcripts on your own device.
-- [Trilium Notes](https://github.com/TriliumNext/Trilium). Personal knowledge base for organising notes in a tree structure.
-- [Vaultwarden](https://github.com/dani-garcia/vaultwarden). Lightweight password vault you can host yourself, works with Bitwarden apps.
+- [Anarlog](https://github.com/fastrepl/anarlog). Private meeting notepad that keeps notes and transcripts on your own machine.
+- [Trilium Notes](https://github.com/TriliumNext/Trilium). Personal knowledge base for organising notes in a tree.
+- [Vaultwarden](https://github.com/dani-garcia/vaultwarden). Lightweight password vault you can host yourself.
 
 ## Starter finds
 
