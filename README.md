@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 24 December 2026
+
+A good mix today, accounting, time, translation and bookmarks.
+
+- [Beancount](https://github.com/beancount/beancount). Double entry accounting from plain text files, neat for keeping records you control.
+- [solidtime](https://github.com/solidtime-io/solidtime). Time tracking for projects and clients, handy before invoicing.
+- [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate). Translation you can run yourself, useful for German practice and documents.
+- [Karakeep](https://github.com/karakeep-app/karakeep). Bookmarks, notes and images in one searchable place.
+- [OCA bank statement import](https://github.com/OCA/bank-statement-import). Odoo addons for importing bank statements into accounting.
+
 ## 23 December 2026
 
 A handy mix today, time, money, files, notes and backups.
@@ -80,3 +90,5 @@ These were starred first, on 18 and 19 December 2026.
 - [Jellyfin](https://github.com/jellyfin/jellyfin). Your own movies, shows and music server.
 - [Home Assistant](https://github.com/home-assistant/core). Smart home control in one place.
 - [Anki](https://github.com/ankitects/anki). Flashcards for learning, great for German words.
+
+
