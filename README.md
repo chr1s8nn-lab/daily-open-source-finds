@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 26 December 2026
+
+A useful mix today, ERP, personal finance, receipts, spreadsheets and documents.
+
+- [Aureus ERP](https://github.com/aureuserp/aureuserp). ERP software covering accounting, sales, purchases, inventory and human resources.
+- [ezBookkeeping](https://github.com/mayswind/ezbookkeeping). Personal finance tracking you can run yourself, handy for accounts, transactions and statistics.
+- [TaxHacker](https://github.com/vas3k/TaxHacker). Sorts receipts, invoices and transactions into categories, useful when paperwork piles up.
+- [Grist](https://github.com/gristlabs/grist-core). Spreadsheets with database features, good for organising lists and numbers beyond a plain sheet.
+- [MinerU](https://github.com/opendatalab/MinerU). Turns PDFs and office documents into clean text, handy for working with long documents.
+
 ## 25 December 2026
 
 A Christmas Day mix, accounting, invoicing, reading, listening and keeping an eye on web pages.
