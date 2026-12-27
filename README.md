@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 27 December 2026
+
+A good mix today, German accounting, bookkeeping, ERP and spreadsheets.
+
+- [haben](https://github.com/Speicherstadt/haben). German accounting you can run yourself, with electronic invoices, bank matching and DATEV export.
+- [beancount.io](https://github.com/bex-co/beancount-io). Double entry bookkeeping in a mobile app, based on plain text accounting files.
+- [IDURAR](https://github.com/idurar/idurar-erp-crm). ERP and CRM with accounting, invoicing, quotes and payments.
+- [Baserow](https://github.com/baserow/baserow). Spreadsheet style databases for organising lists, records and small office workflows.
+- [Teable](https://github.com/teableio/teable). A spreadsheet database for organising records and numbers in a familiar sheet view.
+
 ## 26 December 2026
 
 A useful mix today, ERP, personal finance, receipts, spreadsheets and documents.
