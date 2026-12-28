@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 28 December 2026
+
+A useful mix today, invoicing, office files, PDFs and Odoo tools.
+
+- [InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf). Invoicing for small business and freelance work, with estimates and payments.
+- [ONLYOFFICE DocumentServer](https://github.com/ONLYOFFICE/DocumentServer). Documents, spreadsheets, presentations and PDFs in the browser.
+- [PDF Arranger](https://github.com/pdfarranger/pdfarranger). Merge, split, rotate and rearrange PDF pages in a simple window.
+- [OCA credit control](https://github.com/OCA/credit-control). Odoo tools for following up customer credit and overdue invoices.
+- [OCA knowledge](https://github.com/OCA/knowledge). Document and knowledge pages inside Odoo, handy for keeping work notes together.
+
 ## 27 December 2026
 
 A good mix today, German accounting, bookkeeping, ERP and spreadsheets.
