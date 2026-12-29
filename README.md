@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 29 December 2026
+
+A good mix today, ERP, billing and personal finance.
+
+- [Ever Gauzy](https://github.com/ever-co/gauzy). Projects, time, invoices and expenses in one place.
+- [Meteroid](https://github.com/meteroid-oss/meteroid). Subscription billing and invoicing with quotes and payments.
+- [Personal Management System](https://github.com/Volmarg/personal-management-system). Notes, files, payments and passwords in one web app.
+- [Paisa](https://github.com/ananthakumaran/paisa). Personal finance reports from plain text accounting files.
+- [Money Manager EX](https://github.com/moneymanagerex/moneymanagerex). Simple desktop tracking for accounts, budgets and spending.
+
 ## 28 December 2026
 
 A useful mix today, invoicing, office files, PDFs and Odoo tools.
