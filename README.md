@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 30 December 2026
+
+A practical mix today, invoicing, notes, PDFs, chat and contacts.
+
+- [SolidInvoice](https://github.com/SolidInvoice/SolidInvoice). Simple invoicing for clients, quotes and payments, handy for small business billing.
+- [SilverBullet](https://github.com/silverbulletmd/silverbullet). Markdown notes you can run yourself, good for work notes and everyday lists.
+- [pdf.js](https://github.com/mozilla/pdf.js). A PDF reader in the browser, useful for opening invoices and documents without extra software.
+- [Zulip](https://github.com/zulip/zulip). Team chat with topics, so conversations stay easier to follow.
+- [Monica](https://github.com/monicahq/monica). A personal contacts manager for remembering people, dates and important details.
+
 ## 29 December 2026
 
 A good mix today, ERP, billing and personal finance.
