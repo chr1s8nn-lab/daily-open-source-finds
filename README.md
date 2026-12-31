@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 31 December 2026
+
+A useful mix to end the year, data, photos, notes, scanned PDFs and private search.
+
+- [Mathesar](https://github.com/mathesar-foundation/mathesar). A spreadsheet style view of your data, handy for records and numbers.
+- [Ente](https://github.com/ente/ente). Private storage for photos and files, with encryption built in.
+- [Outline](https://github.com/outline/outline). Team notes and documents in one searchable place.
+- [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF). Makes scanned PDFs searchable, useful for invoices and old documents.
+- [SearXNG](https://github.com/searxng/searxng). Private search that pulls results from several search services.
+
 ## 30 December 2026
 
 A practical mix today, invoicing, notes, PDFs, chat and contacts.
@@ -116,3 +126,15 @@ Five good ones today, accounting, signing, spreadsheets and food.
 - [Documenso](https://github.com/documenso/documenso). Document signing you can run yourself, handy for agreements.
 - [NocoDB](https://github.com/nocodb/nocodb). Turns a database into a friendly spreadsheet, useful for records and lists.
 - [Mealie](https://github.com/mealie-recipes/mealie). Recipe manager and meal planner for day to day cooking.
+## 31 December 2026
+
+A useful mix to end the year, data, photos, notes, scanned PDFs and private search.
+
+- [Mathesar](https://github.com/mathesar-foundation/mathesar). A spreadsheet style view of your data, handy for records and numbers.
+- [Ente](https://github.com/ente/ente). Private storage for photos and files, with encryption built in.
+- [Outline](https://github.com/outline/outline). Team notes and documents in one searchable place.
+- [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF). Makes scanned PDFs searchable, useful for invoices and old documents.
+- [SearXNG](https://github.com/searxng/searxng). Private search that pulls 
+
+
+
