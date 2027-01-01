@@ -2,6 +2,16 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 1 January 2027
+
+A good start to the year, shared expenses, bookmarks, notes, tasks and documents.
+
+- [Spliit](https://github.com/spliit-app/spliit). Splits shared expenses with friends and family, handy for trips and household costs.
+- [Linkwarden](https://github.com/linkwarden/linkwarden). Saves bookmarks and web pages so useful links stay easy to find again.
+- [Memos](https://github.com/usememos/memos). Quick notes in a personal timeline, good for everyday thoughts and reminders.
+- [Vikunja](https://github.com/go-vikunja/vikunja). Task lists and projects you can run yourself, useful for work and home.
+- [Docmost](https://github.com/docmost/docmost). Team documents and wiki pages in one searchable place.
+
 ## 31 December 2026
 
 A useful mix to end the year, data, photos, notes, scanned PDFs and private search.
@@ -72,7 +82,6 @@ A Christmas Day mix, accounting, invoicing, reading, listening and keeping an ey
 - [Audiobookshelf](https://github.com/audiobookshelf/audiobookshelf). Your own library for audiobooks and podcasts, with listening progress kept in sync.
 - [changedetection.io](https://github.com/dgtlmoon/changedetection.io). Watches web pages for changes, useful for price drops and important updates.
 
-
 ## 24 December 2026
 
 A good mix today, accounting, time, translation and bookmarks.
@@ -82,7 +91,6 @@ A good mix today, accounting, time, translation and bookmarks.
 - [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate). Translation you can run yourself, useful for German practice and documents.
 - [Karakeep](https://github.com/karakeep-app/karakeep). Bookmarks, notes and images in one searchable place.
 - [OCA bank statement import](https://github.com/OCA/bank-statement-import). Odoo addons for importing bank statements into accounting.
-
 
 ## 23 December 2026
 
@@ -94,7 +102,6 @@ A handy mix today, time, money, files, notes and backups.
 - [Logseq](https://github.com/logseq/logseq). Notes and knowledge management that stays organised.
 - [Duplicati](https://github.com/duplicati/duplicati). Encrypted backups for keeping important files safe.
 
-
 ## 22 December 2026
 
 Five good ones today, PDFs, forms, backups, photos and music.
@@ -105,7 +112,6 @@ Five good ones today, PDFs, forms, backups, photos and music.
 - [PhotoPrism](https://github.com/photoprism/photoprism). Private photo library that organises pictures for you.
 - [Navidrome](https://github.com/navidrome/navidrome). Your own music streaming server for your collection.
 
-
 ## 21 December 2026
 
 Five good ones today, accounting, dashboards, notes, files and passwords.
@@ -115,7 +121,6 @@ Five good ones today, accounting, dashboards, notes, files and passwords.
 - [Joplin](https://github.com/laurent22/joplin). Notes and to do lists with sync.
 - [Nextcloud](https://github.com/nextcloud/server). Your own files, calendar and contacts in one place.
 - [Bitwarden](https://github.com/bitwarden/server). Password manager for all your logins.
-
 
 ## 20 December 2026
 
