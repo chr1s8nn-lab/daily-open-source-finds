@@ -2,6 +2,17 @@
 
 A small daily list of open source tools worth a look, mostly around accounting, work and day to day life.
 
+## 2 January 2027
+
+A practical mix today, scheduling, CRM, office documents, recipes and kanban boards.
+
+- [Cal.diy](https://github.com/calcom/cal.diy). Scheduling pages for meetings, handy for sharing booking times without lots of messages.
+- [Twenty](https://github.com/twentyhq/twenty). CRM for contacts, companies and deals, useful for keeping client work organised.
+- [CryptPad](https://github.com/cryptpad/cryptpad). Documents, sheets and presentations you can work on together in the browser.
+- [Tandoor Recipes](https://github.com/TandoorRecipes/recipes). Recipe collection with meal planning and shopping lists for the week.
+- [Planka](https://github.com/plankanban/planka). Kanban boards for projects and tasks, simple to follow at work or home.
+
+
 ## 1 January 2027
 
 A good start to the year, shared expenses, bookmarks, notes, tasks and documents.
